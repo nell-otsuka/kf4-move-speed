@@ -1,0 +1,21 @@
+{
+  "name": "Movement Speed",
+  "version": "1.0.0",
+  "author": "nell-otsuka",
+  "description": "Faster walking and running, each with its own speed. Speeding up and stopping scale with it, so it feels the same, only quicker. Weight, ailments and turning are unchanged.",
+  "holyland": "0.4.0",
+  "api": 1,
+  "plugin": { "windows-x64": "bin/windows-x64/move_speed.dll" },
+  "settings": [
+    { "key": "enabled", "label": "Enabled", "type": "toggle", "default": 1,
+      "help": "Off: walking and running as in the original game. Takes effect at once." },
+    { "key": "walk_speed", "label": "Walk Speed", "type": "choice",
+      "choices": ["1x (original)", "1.25x", "1.5x", "1.75x", "2x", "2.5x", "3x"], "default": 2,
+      "help": "How fast you walk." },
+    { "key": "run_speed", "label": "Run Speed", "type": "choice",
+      "choices": ["1x (original)", "1.25x", "1.5x", "1.75x", "2x", "2.5x", "3x"], "default": 2,
+      "help": "How fast you run, on top of running's own 1.6x." },
+    { "key": "in_water", "label": "Also in Water", "type": "toggle", "default": 0,
+      "help": "Off: wading, swimming and slow ground stay at the original speed." }
+  ]
+}
